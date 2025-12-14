@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <title>Personal Portofolio</title>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+            <h1 data-aos="flip-up" data-aos-duration="1000">Personal Portofolio</h1>
+            </div>
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="100"><a href="#">Home</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="150"><a href="#">About Me</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="200"><a href="#">Projects</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="250"><a href="#">Services</a></div>
+            </div>
+            <button data-aos="fade-left" data-aos-duration="1000" data-aos-delay="100">Contact Me</button>
+        </div>
+        <svg class="hamburg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="34px" height="32px"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z"/></svg>
+        <div class="dropmenu">
+            <a href="#">Home</a>
+            <a href="#">About Me</a>
+            <a href="#">Projects</a>
+            <a href="#">Services</a>
+            <button>Contact Me</button>
+            <svg class="cancel" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" width="34px" height="32px"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M55.1 73.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L147.2 256 9.9 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192.5 301.3 329.9 438.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.8 256 375.1 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192.5 210.7 55.1 73.4z"/></svg>
+        </div>
+    </nav>
+    <section>
+        <div class="content">
+            <div class="main-content">
+                <h1 data-aos="fade-right" data-aos-duration="1000" data-aos-delay="100">Hi! I Am</h1>
+                <span data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">Ahmad Humam</span>
+                <h2 data-aos="fade-left" data-aos-duration="1000" data-aos-delay="150">Frontend Web Developer</h2>
+                <p data-aos="flip-up" data-aos-duration="1000" data-aos-delay="200">Creative, detail-oriented Front-End Website Developer with a passion for crafting visually stunning and highly responsive user interfaces. Skilled in translating design concepts into seamless digital experiences using modern web technologies like HTML5, CSS3, JavaScript, and frameworks such as React, Vue.js, or Angular. Adept at optimizing performance, ensuring cross-browser compatibility, and implementing mobile-first design principles. Collaborates effectively with designers, back-end developers, and stakeholders to deliver intuitive and engaging websites that elevate brand presence and user satisfaction.</p>
+                <div class="buttons">
+                    <button data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">Hire Me</button>
+                    <button data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">See My Portofolio</button>
+                </div>
+            </div>
+            <div class="image">
+                <img src="main image.png" data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="100">
+            </div>
+        </div>
+    </section>
+    <script>
+        const hamburg = document.querySelector(".hamburg")
+        const cancel = document.querySelector(".cancel")
+        const navbar = document.querySelector(".dropmenu")
+
+        hamburg.addEventListener("click",() => {
+            navbar.style.transform = "translateY(0px)"
+        })
+
+         cancel.addEventListener("click",() => {
+            navbar.style.transform = "translateY(-300px)"
+        })
+    </script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+    AOS.init();
+  </script>
+</body>
+</html>
